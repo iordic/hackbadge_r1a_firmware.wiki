@@ -7,5 +7,3 @@
 [[ Uso | Usage ]]
 
 [[ Desarrollo | Development ]]
-
-[[ Créditos | Credits ]]
