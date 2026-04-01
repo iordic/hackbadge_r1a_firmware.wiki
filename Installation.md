@@ -46,11 +46,11 @@ Si no es la primera vez omitir `0x0 bootloader.bin` y `0x8000 partitions.bin`.
 Sólo funciona en navegadores que implementen la [API Web Serial](https://developer.mozilla.org/en-US/docs/Web/API/Serial#browser_compatibility).
 
 Se puede flashear usando alguna de las siguientes webs:
-* https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
+* https://esptool.spacehuhn.com/
 
 ![spacehuhn espwebtool](img/flash_espwebtool.png "Herramienta web para flashear esp de Spacehuhn")
 
-* https://esptool.spacehuhn.com/
+* https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
 
 ![Adafruit Webserial flasher](img/flash_adafruit_webserial.png "Web de Adafruit para flashear esp32")
 
