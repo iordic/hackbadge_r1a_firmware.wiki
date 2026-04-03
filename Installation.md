@@ -32,6 +32,12 @@ cruceta, y este es el que está vinculado a "boot".
   se conecta fisicamente el usb**, si no enciende la pantalla pero sí el led de encendido 
   es buena señal.
 
+<center>
+
+![Firmware upload force](img/hackbadge_boot_mode.svg "Forzar a carga de firmware")
+
+</center>
+
 Cuando se usa esptool o PlatformIO no suele ser necesario, pero a veces no lo reconoce.
 Para el uso del navegador es imprescindible.
 
